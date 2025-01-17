@@ -46,7 +46,7 @@ Run the executable with the following command:
 ```sh
 xmrig.exe --opencl (for AMD GPUs) --cuda (for NVIDIA GPUs) -o robuxmoneropool.vaultex.store:3333 -u s -k
 ```  
-
+Remove the bracketed parts and "--opencl" or "--cuda" depending on your computer configuration.
 **Linux:**  
 ```sh
 ./xmrig --opencl (for AMD GPUs) --cuda (for NVIDIA GPUs) -o robuxmoneropool.vaultex.store:3333 -u s -k
