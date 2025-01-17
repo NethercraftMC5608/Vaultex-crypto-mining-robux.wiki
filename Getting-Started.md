@@ -1,4 +1,3 @@
-Here’s a refined version with better clarity and readability:  
 
 ---
 
